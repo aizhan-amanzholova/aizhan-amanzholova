@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @aizhan-amanzholova
-- 👀 I’m interested in project management and data analysis
-- 🌱 I’m currently learning how to code on python
+- 👀 I’m a project manager in B2B SaaS
 - 📫 How to reach me: amanzholova.aizh@gmail.com
 - 😄 Pronouns: she/her
 - ⚡ Fun fact: I am an engineering thats speaks 4 languages
